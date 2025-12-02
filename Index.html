@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 pagina formulario</title>
+</head>
+<body>
+    <h4>Este formulario va dirigido a:</h4>
+    <p>Este formulario se realiza unicamente con fines practicos, los datos que se solicitan e introduzcan no representan informacion real, gracias</p>
+    <h2>Formulario de registro</h2>
+    <div class="Container"></div>
+    <fieldset>
+        <legend>Datos Personales</legend>
+
+        <form class="form">
+
+    <label for="Nombre">Nombre completo:</label>
+    <input type="text" id="Nombre"class="box" required>
+
+    <label for="Telefono">Numero de telefono</label>
+   <input type="tel" id="telefono"  class="box"  required pattern="[0-9]" minlength="10">
+
+   <label for="Naciemiento">Fecha de Naciemiento</label>
+   <input type="date" id="Naciemiento" class="box" required>
+    </fieldset>
+    <fieldset>
+        <legend>Informacion de registro</legend>
+
+<label for="Correo">Escribe tu Correo: </label>
+    <input type="email" id="correo"class="box" required>
+
+    <label for="contraseña">ingrese contraseña</label>
+    <input type="password" id="password" class="box" required minlength="8">
+    </fieldset>
+</body>
+</html>
